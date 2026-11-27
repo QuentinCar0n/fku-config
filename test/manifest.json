@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "version": 2,
+  "minAppBuild": 1,
+  "published": "2026-11-27T02:14:58Z",
+  "base": "packs/2/",
+  "words": [
+    {
+      "id": "starbucks",
+      "label": "Starbucks",
+      "color": [
+        1.0,
+        0.18,
+        0.57
+      ]
+    },
+    {
+      "id": "netflix",
+      "label": "Netflix",
+      "color": [
+        0.49,
+        1.0,
+        0.31
+      ]
+    },
+    {
+      "id": "uber",
+      "label": "Uber",
+      "color": [
+        0.31,
+        0.82,
+        1.0
+      ]
+    },
+    {
+      "id": "amazon",
+      "label": "Amazon",
+      "color": [
+        1.0,
+        0.8,
+        0.2
+      ]
+    },
+    {
+      "id": "tiktok",
+      "label": "TikTok",
+      "color": [
+        0.7,
+        0.45,
+        1.0
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": "FKUKeywords.mlpackage/Data/com.apple.CoreML/model.mlmodel",
+      "sha256": "9c984cd057d06e2c13e7f54ed9c788529a935506b7adf28467db1c4c30ab05b0",
+      "size": 17610
+    },
+    {
+      "path": "FKUKeywords.mlpackage/Data/com.apple.CoreML/weights/weight.bin",
+      "sha256": "1d7ab80a470c97961f9a1a0983174990f1416fcf01f530b5236c08c519722c13",
+      "size": 950208
+    },
+    {
+      "path": "FKUKeywords.mlpackage/Manifest.json",
+      "sha256": "034ae68ea9022faca7c179c450676d15b1fba21afd0ba6678c80bc381a1d28fd",
+      "size": 617
+    },
+    {
+      "path": "voice_bank.json",
+      "sha256": "e69352d0880227d239c1d9b588c2c9a3f9e1f0b4cad6e7d1b88e8158b10dc3a5",
+      "size": 640921
+    }
+  ]
+}
